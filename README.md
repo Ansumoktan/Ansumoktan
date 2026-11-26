@@ -44,7 +44,6 @@ interests:
   - Node.js and Express.js
   - TypeScript and JavaScript
   - MongoDB , PostgreSQL 
-  - socket.io and Docker
   - Python and C/C++
   - Object-Oriented Programming
   - Networking 
