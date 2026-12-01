@@ -40,7 +40,7 @@ currently:
 
 interests:
   - Full-Stack Development
-  - React and Next.js,ejs
+  - React and Next.js
   - Node.js and Express.js
   - TypeScript and JavaScript
   - MongoDB , PostgreSQL 
