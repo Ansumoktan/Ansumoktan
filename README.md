@@ -37,6 +37,7 @@ currently:
   - Learning backend development with TypeScript
   - Exploring Next.js and system design
   - Practicing WebSocket and real-time communication
+  
 
 interests:
   - Full-Stack Development
@@ -46,8 +47,8 @@ interests:
   - MongoDB , PostgreSQL 
   - Python and C/C++
   - Object-Oriented Programming
-  - Networking 
-  - AI and Problem Solving
+  - Networking
+
 ```
 
 I'm a developer passionate about building useful, scalable, and reliable web applications. I enjoy learning new technologies, solving problems, and turning ideas into real-world projects.
