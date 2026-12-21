@@ -1,188 +1,136 @@
-# 👋 Hey, I'm Bina Tamang!
+ <div align="center">
 
-\<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090014,40:4B0082,100:00BFFF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=55&fontAlignY=45&animation=twinkling&stroke=8B5CF6&strokeWidth=1" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6dd5ed&height=200&section=header&text=Hey%20There!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20GitHub%20Profile%20🚀&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:667eea,50:764ba2,100:6dd5ed\&height=200\&section=header\&text=Hey%20There!\&fontSize=45\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Welcome%20to%20my%20GitHub%20Profile%20🚀\&descAlignY=58\&descSize=18)" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=FULL+STACK+DEVELOPER;MERN+STACK+%7C+TYPESCRIPT;BUILDING+THE+FUTURE+ONE+COMMIT+AT+A+TIME;LEARN+%E2%80%A2+BUILD+%E2%80%A2+CREATE" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+in+Progress+🚀;MERN+Stack+Developer+💻;Building+Real-Time+Applications+⚡;Exploring+Cloud+%26+DevOps+☁️;Always+Learning%2C+Always+Building+🌱](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Full-Stack+Developer+in+Progress+🚀;MERN+Stack+Developer+💻;Building+Real-Time+Applications+⚡;Exploring+Cloud+%26+DevOps+☁️;Always+Learning%2C+Always+Building+🌱)" />
+<br/>
 
-### Full-Stack Developer | MERN Stack | Backend Development
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8B5CF6?style=for-the-badge&labelColor=090014"/>
+<img src="https://img.shields.io/badge/LOCATION-NEPAL-00BFFF?style=for-the-badge&labelColor=090014"/>
 
-\<p>
-\<a href="[https://github.com/Ansumoktan](https://github.com/Ansumoktan)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
-\<a href="[https://www.linkedin.com/in/bina-tamang-0a099b368/](https://www.linkedin.com/in/bina-tamang-0a099b368/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
-\<a href="mailto\:binatamang33917\@gmail.com">\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
-\<a href="[https://ansumoktan.dev](https://ansumoktan.dev)">\<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>\</a>
-\</p>
+</div>
 
-\<img src="[https://komarev.com/ghpvc/?username=Ansumoktan&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Ansumoktan\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
+<table>
+<tr>
+<td width="55%" valign="top">
 
-\</div>
+### ✦ WHO AM I?
 
----
+Hey! I'm **Bina Tamang** 👋
 
-## 👩‍💻 About Me
+A developer passionate about building modern web applications and understanding how technology works behind the scenes.
 
-```yaml
-name: Bina Tamang
-username: Ansumoktan
-location: Kathmandu, Nepal
-role: Full-Stack Developer in Progress
+- 💻 Full-Stack Development
+- ⚡ Backend & Real-Time Systems
+- 🌱 Always learning new technologies
+- ☁️ Exploring Cloud & DevOps
+- 🎯 Growing into a better Software Engineer
 
-currently_learning:
-  - Advanced Backend Development
-  - TypeScript
-  - Node.js and Express.js
-  - PostgreSQL
-  - Socket.IO and WebSockets
+</td>
+<td width="45%" align="center" valign="middle">
 
-interests:
-  - Full-Stack Development
-  - Software Engineering
-  - Cloud Computing
-  - DevOps
-  - Problem Solving
-```
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260"/>
 
-Hey! I'm a developer who enjoys turning ideas into functional applications.
+**THINK · CODE · CREATE**
 
-I love understanding how things work behind the scenes, solving problems, and continuously improving my development skills.
-
-- 🔭 Building full-stack web applications.
-- 🌱 Learning backend development with TypeScript.
-- ⚡ Exploring real-time communication using Socket.IO.
-- 🗄️ Working with MongoDB and PostgreSQL.
-- 🧠 Practicing Data Structures and Algorithms.
-- ☁️ Interested in Cloud Computing and DevOps.
-- 🎯 Working toward becoming a better software engineer.
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+<div align="center">
 
-### 🎨 Frontend Development
+### ✦ TECH ARSENAL
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux)" />
-\</p>
+</div>
 
-### ⚙️ Backend Development
+<table align="center">
+<tr>
+<td align="center" width="50%">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,ts](https://skillicons.dev/icons?i=nodejs,express,ts)" />
-\<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socketdotio\&logoColor=white)"/>
-\</p>
+**FRONTEND**
 
-### 🗄️ Databases
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&perline=4"/>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql](https://skillicons.dev/icons?i=mongodb,postgres,mysql)" />
-\</p>
+</td>
+<td align="center" width="50%">
 
-### 💻 Programming Languages
+**BACKEND**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=js,ts,python,c,cpp](https://skillicons.dev/icons?i=js,ts,python,c,cpp)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,ts,postgres,mongodb&perline=4"/>
 
-### 🔧 Tools & Platforms
+</td>
+</tr>
+<tr>
+<td align="center">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postman](https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postman)" />
-\</p>
+**LANGUAGES**
 
-### ☁️ Exploring Next
+<img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp&perline=4"/>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,docker,nginx,dotnet](https://skillicons.dev/icons?i=aws,docker,nginx,dotnet)" />
-\</p>
+</td>
+<td align="center">
 
----
+**TOOLS**
 
-## 🚀 My Learning Journey
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux&perline=4"/>
 
-| Area            | Technologies                          |
-| --------------- | ------------------------------------- |
-| Frontend        | React, Next.js, Tailwind CSS          |
-| Backend         | Node.js, Express.js, TypeScript       |
-| Database        | MongoDB, PostgreSQL, MySQL            |
-| Real-Time       | Socket.IO, WebSockets                 |
-| Programming     | JavaScript, TypeScript, Python, C/C++ |
-| Problem Solving | DSA, LeetCode                         |
-| Future Goals    | .NET, Cloud, DevOps                   |
+</td>
+</tr>
+</table>
 
 ---
 
-## 💻 Projects & Development
+<div align="center">
 
-I'm continuously building projects to improve my development skills.
+### ✦ CURRENTLY BUILDING
 
-**Areas I'm working on:**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=00BFFF&center=true&vCenter=true&width=550&lines=Full+Stack+E-Commerce+Application;REST+API+Development;Socket.IO+Real-Time+Communication;TypeScript+%2B+PostgreSQL;Exploring+Cloud+%26+DevOps"/>
 
-- 🛒 E-commerce Applications — Full-stack shopping applications.
-- 🔐 Authentication Systems — JWT, OTP verification and password recovery.
-- ⚡ Real-Time Applications — Live updates using Socket.IO.
-- 🗄️ Backend Systems — REST APIs, CRUD operations and database relationships.
-- 🌐 Web Applications — Responsive interfaces using React and Next.js.
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+<div align="center">
 
-\<div align="center">
+### ✦ GITHUB ANALYTICS
 
-\<a href="[https://github.com/Ansumoktan](https://github.com/Ansumoktan)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Ansumoktan\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-\</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=A78BFA&icon_color=00BFFF&text_color=FFFFFF"/>
 
-\<a href="[https://github.com/Ansumoktan](https://github.com/Ansumoktan)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" />
-\</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=A78BFA&text_color=FFFFFF"/>
 
-\<br/>
+<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Ansumoktan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ansumoktan\&theme=tokyonight\&hide_border=true)" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Ansumoktan&theme=tokyonight&hide_border=true&background=090014&ring=A78BFA&fire=00BFFF&currStreakLabel=A78BFA"/>
 
-\</div>
+</div>
 
 ---
 
-## 🐍 Watch My Contributions Get Eaten!
+<div align="center">
 
-\<div align="center">
+### ✦ CONTRIBUTION MATRIX
 
-\<img src="[https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
-\</div>
-
----
-
-## 🎯 My Philosophy
-
-\<div align="center">
-
-### "First understand the logic, then write the code."
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=BC8CFF&center=true&vCenter=true&width=650&lines=Consistency+beats+perfection.;Every+bug+is+a+learning+opportunity.;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Improve;Keep+building.+Keep+growing.+🚀](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1200\&color=BC8CFF\&center=true\&vCenter=true\&width=650\&lines=Consistency+beats+perfection.;Every+bug+is+a+learning+opportunity.;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Improve;Keep+building.+Keep+growing.+🚀)" />
-
-\</div>
+</div>
 
 ---
 
-## 🌐 Let's Connect!
+<div align="center">
 
-\<div align="center">
+### ✦ CONNECT WITH ME
 
-I'm always interested in connecting with developers, learning new things, and collaborating on interesting projects.
+<a href="https://github.com/Ansumoktan"><img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/bina-tamang-0a099b368/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:binatamang33917@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-\<a href="[https://github.com/Ansumoktan](https://github.com/Ansumoktan)"> \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-black?style=for-the-badge\&logo=github)"/> \</a>
+<br/><br/>
 
-\<a href="[https://www.linkedin.com/in/bina-tamang-0a099b368/](https://www.linkedin.com/in/bina-tamang-0a099b368/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/> \</a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&pause=1500&color=A78BFA&center=true&vCenter=true&width=500&lines=Code+your+vision.;Build+your+future.;Never+stop+exploring.+%E2%9C%A8"/>
 
-\<br/>\<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:00BFFF&height=120&section=footer"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:6dd5ed&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:667eea,50:764ba2,100:6dd5ed\&height=120\&section=footer)" width="100%"/>
-
-### ✨ Always Learning. Always Building. Always Growing. ✨
-
-\</div>
+</div>
