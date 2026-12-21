@@ -82,7 +82,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-090014?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ansumoktan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00BFFF)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00BFFF)](https://www.linkedin.com/in/bina-tamang-0a099b368/)
 [![Email](https://img.shields.io/badge/Email-090014?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:binatmg33917@gmail.com)
 
 <br/>
