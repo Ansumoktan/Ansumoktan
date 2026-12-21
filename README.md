@@ -2,8 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?text=Hey%20Everyone!%20👋&animation=fadeIn&type=waving&color=gradient&height=120&fontSize=35" alt="Animated header" />
 
-<h3>Hi, I'm Bina Tamang 👋</h3>
-<p>Full-Stack Developer | MERN Stack | Lifelong Learner</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Bina+Tamang+%F0%9F%91%8B;Full-Stack+Developer;MERN+Stack+Developer;Always+Learning%2C+Always+Building" alt="Typing introduction" />
+
+<h3>Full-Stack Developer | MERN Stack | Lifelong Learner</h3>
 
 </div>
 
@@ -36,18 +37,16 @@ currently:
   - Learning backend development with TypeScript
   - Exploring Next.js and system design
   - Practicing WebSocket and real-time communication
-  
 
 interests:
   - Full-Stack Development
   - React and Next.js
   - Node.js and Express.js
   - TypeScript and JavaScript
-  - MongoDB , PostgreSQL 
+  - MongoDB, PostgreSQL
   - Python and C/C++
   - Object-Oriented Programming
   - Networking
-
 ```
 
 I'm a developer passionate about building useful, scalable, and reliable web applications. I enjoy learning new technologies, solving problems, and turning ideas into real-world projects.
@@ -103,7 +102,6 @@ I'm a developer passionate about building useful, scalable, and reliable web app
 - CRUD Operations
 - Networking Fundamentals
 - Database Management
-  
 
 ---
 
