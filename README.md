@@ -41,33 +41,47 @@
 
 **Frontend**
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux)
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux"/>
+</p>
 
 **Backend & Database**
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres)
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres"/>
+</p>
 
-**Languages & Tools**
+**Programming Languages & Tools**
 
-![Tools](https://skillicons.dev/icons?i=python,c,cpp,git,github,vscode,linux,figma,postman)
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,vscode,linux,figma,postman"/>
+</p>
 
-**Currently Exploring:** Socket.IO · REST APIs · OOP · DSA · Cloud & DevOps
+**Currently Exploring ☁️**
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform"/>
+</p>
+
+<sub>Cloud Computing · Containerization · Infrastructure as Code</sub>
 
 ### 🚀 Currently Building
 
-- Full Stack E-Commerce Application
-- REST API with Node.js, TypeScript & PostgreSQL
-- Real-Time Communication using Socket.IO
+- 🛒 Full Stack E-Commerce Application
+- ⚙️ REST API with Node.js, TypeScript & PostgreSQL
+- 🔌 Real-Time Communication using Socket.IO
 
 ### 📊 GitHub Stats
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true"/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&theme=tokyo-night&hide_border=true&area=true" />
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -79,9 +93,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00BFFF)](https://www.linkedin.com/)
 [![Email](https://img.shields.io/badge/Email-090014?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:binatmg33917@gmail.com)
 
-</div>
+<br/>
 
-<div align="center">
+**✨ Always Learning. Always Building. Always Growing.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:090014,50:4B0082,100:00BFFF" width="100%"/>
 
