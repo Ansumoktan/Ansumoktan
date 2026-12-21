@@ -57,14 +57,6 @@
 <img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,vscode,linux,figma,postman"/>
 </p>
 
-**Currently Exploring ☁️**
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform"/>
-</p>
-
-<sub>Cloud Computing · Containerization · Infrastructure as Code</sub>
-
 ### 🚀 Currently Building
 
 - 🛒 Full Stack E-Commerce Application
