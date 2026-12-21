@@ -28,6 +28,7 @@ A developer passionate about building modern web applications and understanding 
 - 🎯 Growing into a better Software Engineer
 
 </td>
+
 <td width="45%" align="center" valign="middle">
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260"/>
@@ -55,6 +56,7 @@ A developer passionate about building modern web applications and understanding 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&perline=4"/>
 
 </td>
+
 <td align="center" width="50%">
 
 **BACKEND**
@@ -63,6 +65,7 @@ A developer passionate about building modern web applications and understanding 
 
 </td>
 </tr>
+
 <tr>
 <td align="center">
 
@@ -71,6 +74,7 @@ A developer passionate about building modern web applications and understanding 
 <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp&perline=4"/>
 
 </td>
+
 <td align="center">
 
 **TOOLS**
@@ -113,7 +117,9 @@ A developer passionate about building modern web applications and understanding 
 
 ### ✦ CONTRIBUTION MATRIX
 
-<img src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=00BFFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
@@ -123,9 +129,15 @@ A developer passionate about building modern web applications and understanding 
 
 ### ✦ CONNECT WITH ME
 
-<a href="https://github.com/Ansumoktan"><img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/></a>
-<a href="https://www.linkedin.com/in/bina-tamang-0a099b368/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:binatamang33917@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Ansumoktan">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/in/bina-tamang-0a099b368/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:binatamang33917@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 <br/><br/>
 
