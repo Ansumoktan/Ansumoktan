@@ -1,23 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:050014,25:240046,55:5A189A,80:7B2CBF,100:00D4FF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=55&fontAlignY=45&animation=twinkling&stroke=00D4FF&strokeWidth=1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=170&color=0:090014,45:4B0082,100:00BFFF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=48&fontAlignY=48&animation=twinkling&stroke=8B5CF6&strokeWidth=1" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+in+Progress;MERN+Stack+%7C+TypeScript;Backend+Development;Learn+%E2%80%A2+Build+%E2%80%A2+Create" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Full+Stack+Developer+in+Progress;MERN+Stack+%7C+TypeScript;Learn+%E2%80%A2+Build+%E2%80%A2+Create" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ansumoktan&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00D4FF?style=for-the-badge"/>
+![Profile Views](https://komarev.com/ghpvc/?username=Ansumoktan&color=8B5CF6&style=flat)
+![Status](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00BFFF?style=flat)
 
 </div>
 
 ---
 
-### 👩‍💻 About Me
+### 👨‍💻 About Me
 
 <table>
 <tr>
-<td width="60%" valign="middle">
+<td width="60%">
 
 - 🌱 Learning **Full Stack Development**
 - 💻 Working with **MERN & TypeScript**
@@ -27,81 +27,66 @@
 - 📍 Nepal
 
 </td>
-<td width="40%" align="center" valign="middle">
+<td width="40%" align="center">
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfW2FaGnkqzGErT2dHgGOXoIrHvbInHMWcVurPitrXpg&s" width="100%" alt="Developer Illustration"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
 
 </td>
 </tr>
 </table>
 
----
-
 ### 🛠️ Tech Stack
 
-**✦ Frontend Development**
+**Frontend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux"/>
 </p>
 
-**✦ Backend & Database**
+**Backend & Database**
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres"/>
 </p>
 
-**✦ Programming Languages & Tools**
+**Programming Languages & Tools**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,vscode,linux,figma,postman&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,vscode,linux,figma,postman"/>
 </p>
-
----
 
 ### 🚀 Currently Building
 
-- 🛒 **Full Stack E-Commerce Application**
-- ⚙️ **REST API** with Node.js, TypeScript & PostgreSQL
-- 🔌 **Real-Time Communication** using Socket.IO
-
----
+- 🛒 Full Stack E-Commerce Application
+- ⚙️ REST API with Node.js, TypeScript & PostgreSQL
+- 🔌 Real-Time Communication using Socket.IO
 
 ### 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&rank_icon=github"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true"/>
 
-<br/><br/>
+<br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=GITHUB%20CONTRIBUTION%20ACTIVITY"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
-
----
 
 ### 🤝 Connect With Me
 
 <div align="center">
 
-<a href="https://github.com/Ansumoktan">
-<img src="https://img.shields.io/badge/GitHub-090014?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-<a href="https://www.linkedin.com/in/bina-tamang-0a099b368/">
-<img src="https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00D4FF"/>
-</a>
-<a href="mailto:binatmg33917@gmail.com">
-<img src="https://img.shields.io/badge/Email-090014?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-090014?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ansumoktan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00BFFF)](https://www.linkedin.com/in/bina-tamang-0a099b368/)
+[![Email](https://img.shields.io/badge/Email-090014?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:binatmg33917@gmail.com)
 
-<br/><br/>
+<br/>
 
 **✨ Always Learning. Always Building. Always Growing.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:050014,40:4B0082,75:7B2CBF,100:00D4FF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:090014,50:4B0082,100:00BFFF" width="100%"/>
 
 </div>
-
