@@ -1,11 +1,7 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=160&color=0:090014,45=4B0082,100=00BFFF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=46&fontAlignY=48&animation=twinkling&stroke=8B5CF6&strokeWidth=1" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=venom&height=160&color=0:090014,45:4B0082,100:00BFFF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=46&fontAlignY=48&animation=twinkling&stroke=8B5CF6&strokeWidth=1" width="100%"/>
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Full+Stack+Developer+in+Progress;MERN+Stack+%7C+TypeScript;Learn+%E2%80%A2+Build+%E2%80%A2+Create" />
-
 <br/>
-
 <img src="https://komarev.com/ghpvc/?username=Ansumoktan&color=8B5CF6&style=flat"/>
 <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00BFFF?style=flat"/>
 
@@ -71,9 +67,9 @@
 
 ## <img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" align="center"/> GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" width="49%" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" width="49%" height="165" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true" width="49%" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true" width="49%" height="165" />
 
 <br/>
 
@@ -81,7 +77,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=00BFFF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="85%" height="180"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=00BFFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
