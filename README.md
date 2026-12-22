@@ -1,57 +1,49 @@
-
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:090014,45:4B0082,100:00BFFF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=52&fontAlignY=48&animation=twinkling&stroke=8B5CF6&strokeWidth=1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=170&color=0:090014,45:4B0082,100:00BFFF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=48&fontAlignY=48&animation=twinkling&stroke=8B5CF6&strokeWidth=1" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+in+Progress;MERN+Stack+%7C+TypeScript;Turning+Ideas+Into+Code;Learn+%E2%80%A2+Build+%E2%80%A2+Grow" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Full+Stack+Developer+in+Progress;MERN+Stack+%7C+TypeScript;Learn+%E2%80%A2+Build+%E2%80%A2+Create" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ansumoktan&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00BFFF?style=for-the-badge"/>
+![Profile Views](https://komarev.com/ghpvc/?username=Ansumoktan&color=8B5CF6&style=flat)
+![Status](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00BFFF?style=flat)
 
 </div>
 
 ---
 
-### 👩🏻‍💻 About Me
+### 👨‍💻 About Me
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="60%">
 
-Hey! I'm **Bina Tamang** 👋
-
-I'm a Computer Science student passionate about building web applications and learning how things work behind the scenes.
-
-- 🌱 Learning Full Stack Development
-- 💻 Working with MERN Stack & TypeScript
-- ⚙️ Interested in Backend Engineering
+- 🌱 Learning **Full Stack Development**
+- 💻 Working with **MERN & TypeScript**
+- ⚡ Exploring **Backend Development**
 - 🔭 Building real-world projects
-- ☁️ Interested in Cloud & DevOps
+- ☁️ Interested in **Cloud & DevOps**
 - 📍 Nepal
 
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="40%" align="center">
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfW2FaGnkqzGErT2dHgGOXoIrHvbInHMWcVurPitrXpg&s=10" width="100%" alt="Bina's Profile Illustration"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
 
 </td>
 </tr>
 </table>
 
----
+### 🛠️ Tech Stack
 
-### 🛠️ Tech Arsenal
-
-**Frontend Development**
+**Frontend**
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux"/>
 </p>
 
-**Backend & Databases**
+**Backend & Database**
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres"/>
@@ -63,25 +55,19 @@ I'm a Computer Science student passionate about building web applications and le
 <img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,vscode,linux,figma,postman"/>
 </p>
 
----
+### 🚀 Currently Building
 
-### 🚀 What I'm Building
+- 🛒 Full Stack E-Commerce Application
+- ⚙️ REST API with Node.js, TypeScript & PostgreSQL
+- 🔌 Real-Time Communication using Socket.IO
 
-| Project | Focus |
-|---|---|
-| 🛒 E-Commerce Application | Full Stack Development |
-| ⚙️ REST APIs | Node.js, TypeScript & PostgreSQL |
-| 🔌 Real-Time Features | Socket.IO |
-
----
-
-### 📊 GitHub Analytics
+### 📊 GitHub Stats
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&rank_icon=github"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true"/>
 
 <br/>
 
@@ -89,9 +75,7 @@ I'm a Computer Science student passionate about building web applications and le
 
 </div>
 
----
-
-### 🤝 Let's Connect
+### 🤝 Connect With Me
 
 <div align="center">
 
@@ -101,9 +85,8 @@ I'm a Computer Science student passionate about building web applications and le
 
 <br/>
 
-**"Dream. Code. Build. Repeat."** 💜
+**✨ Always Learning. Always Building. Always Growing.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:090014,50:4B0082,100:00BFFF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:090014,50:4B0082,100:00BFFF" width="100%"/>
 
 </div>
-
