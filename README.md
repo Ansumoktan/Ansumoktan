@@ -62,20 +62,30 @@
 - 🔌 Real-Time Communication using Socket.IO
 
 ---
-## 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight" alt="GitHub streak" />
-</p>
+## <img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" align="center"/> GitHub Statistics
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/USERNAME" alt="Contribution graph" />
-</p>
+<!-- GitHub Stats -->
+<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&card_width=380" width="380" />
+
+<!-- Top Languages -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true&card_width=380" width="380" />
+
+<br/>
+
+<!-- GitHub Streak -->
+<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true&card_width=500" width="500" />
+
+<br/><br/>
+
+<!-- Contribution Calendar -->
+<img src="https://ghchart.rshah.org/8B5CF6/Ansumoktan" width="85%" alt="GitHub Contribution Graph"/>
+
+<br/>
+
+</div>
 
 ---
 
