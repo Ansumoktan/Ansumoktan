@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=170&color=0:090014,45:4B0082,100:00BFFF&text=BINA%20TAMANG&fontColor=ffffff&fontSize=48&fontAlignY=48&animation=twinkling&stroke=8B5CF6&strokeWidth=1" width="100%"/>
@@ -65,13 +67,17 @@
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&rank_icon=github&include_all_commits=true"/>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8"/>
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ansumoktan&theme=midnight-purple&hide_border=true"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=GITHUB%20CONTRIBUTION%20ACTIVITY"/>
 
 </div>
 
@@ -90,3 +96,4 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:090014,50:4B0082,100:00BFFF" width="100%"/>
 
 </div>
+
