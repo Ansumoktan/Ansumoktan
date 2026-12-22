@@ -62,22 +62,21 @@
 - 🔌 Real-Time Communication using Socket.IO
 
 ---
-
 <div align="center">
 
 ## <img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" align="center"/> GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" width="49%" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&card_width=380" width="380" height="145"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true" width="49%" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true&card_width=380" width="380" height="145"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true" width="75%"/>
+<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true&card_width=500" width="500"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=00BFFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=00BFFF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity&height=150" width="75%"/>
 
 </div>
 
