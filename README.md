@@ -62,28 +62,30 @@
 - 🔌 Real-Time Communication using Socket.IO
 
 ---
-
 <div align="center">
 
 ## <img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" align="center"/> GitHub Statistics
 
 <!-- GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&card_width=380" width="380" />
+<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&card_width=380" width="380"/>
 
 <!-- Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true&card_width=380" width="380" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true&card_width=380" width="380"/>
 
 <br/>
 
 <!-- GitHub Streak -->
-<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true&card_width=500" width="500" />
+<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true&card_width=500" width="500"/>
 
 <br/><br/>
 
 <!-- Contribution Calendar -->
-<img src="https://ghchart.rshah.org/8B5CF6/Ansumoktan" width="85%" alt="GitHub Contribution Graph"/>
+<img src="https://ghchart.rshah.org/8B5CF6/Ansumoktan" width="85%" alt="GitHub Contribution Calendar"/>
 
-<br/>
+<br/><br/>
+
+<!-- Contribution Snake Animation -->
+<img src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg" width="90%" alt="GitHub Contribution Snake"/>
 
 </div>
 
