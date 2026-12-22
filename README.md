@@ -80,8 +80,11 @@
 
 <br/><br/>
 
-<!-- Contribution Calendar -->
-<img src="https://ghchart.rshah.org/8B5CF6/Ansumoktan" width="85%" alt="GitHub Contribution Graph"/>
+<!-- Contribution Snake -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/snake.svg" width="85%" />
+</picture>
 
 <br/>
 
