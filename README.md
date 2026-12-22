@@ -62,33 +62,20 @@
 - 🔌 Real-Time Communication using Socket.IO
 
 ---
+## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight" alt="Top languages" />
+</p>
 
-## <img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" align="center"/> GITHUB DASHBOARD
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight" alt="GitHub streak" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=donut&theme=midnight-purple&hide_border=true" width="49%"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true" width="80%"/>
-
-<br/><br/>
-
-### 📈 Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=8B5CF6&point=00BFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="90%"/>
-
-<br/>
-
-### 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution Snake"/>
-
-</div>
-
+<p align="center">
+  <img src="https://ghchart.rshah.org/USERNAME" alt="Contribution graph" />
+</p>
 
 ---
 
