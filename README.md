@@ -62,32 +62,33 @@
 - 🔌 Real-Time Communication using Socket.IO
 
 ---
+
 <div align="center">
 
-## <img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" align="center"/> GitHub Statistics
+## <img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" align="center"/> GITHUB DASHBOARD
 
-<!-- GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&card_width=380" width="380"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Ansumoktan&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true" width="49%"/>
 
-<!-- Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=compact&theme=midnight-purple&hide_border=true&card_width=380" width="380"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansumoktan&layout=donut&theme=midnight-purple&hide_border=true" width="49%"/>
 
 <br/>
 
-<!-- GitHub Streak -->
-<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true&card_width=500" width="500"/>
+<img src="https://streak-stats.demolab.com?user=Ansumoktan&theme=midnight-purple&hide_border=true" width="80%"/>
 
 <br/><br/>
 
-<!-- Contribution Calendar -->
-<img src="https://ghchart.rshah.org/8B5CF6/Ansumoktan" width="85%" alt="GitHub Contribution Calendar"/>
+### 📈 Contribution Activity
 
-<br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansumoktan&bg_color=090014&color=A78BFA&line=8B5CF6&point=00BFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="90%"/>
 
-<!-- Contribution Snake Animation -->
-<img src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg" width="90%" alt="GitHub Contribution Snake"/>
+<br/>
+
+### 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/Ansumoktan/Ansumoktan/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution Snake"/>
 
 </div>
+
 
 ---
 
